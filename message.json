@@ -14,9 +14,9 @@
       ]
     },
     "announcement": {
-      "message_id": 10,
-      "title": "Major Release: A New Level of Control",
-      "body": "Welcome to our biggest leap in cockpit integration yet! Take direct command with our brand-new zero-latency Interactive Overhead Panel (supporting ToLiss, Fenix, FlyByWire, and iniBuilds), native Fenix MCDU & EFB integration, and hardware-free Virtual Flight Control powered by your device's gyroscope.\n\nWe have also permanently removed all ads across the app, significantly upgraded Head Tracking accuracy, and fixed aircraft repositioning altitude bugs. Enjoy a cleaner, faster, and truly connected flight deck."
+      "message_id": 11,
+      "title": "PC Bridge Update: Version 1.0.07",
+      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nTo prevent issues and ensure everything runs flawlessly, please go to Connection Guide and Documentation > Installation and Connection, and download Simulator Station Bridge v1.0.07."
     },
     "promo_banner": {
       "show": false,
@@ -42,9 +42,9 @@
       ]
     },
     "announcement": {
-      "message_id": 0,
-      "title": "Major Release: A New Level of Control",
-      "body": "Welcome to our biggest leap in cockpit integration yet! Take direct command with our brand-new zero-latency Interactive Overhead Panel (supporting ToLiss, Fenix, FlyByWire, and iniBuilds), native Fenix MCDU & EFB integration, and hardware-free Virtual Flight Control powered by your device's gyroscope.\n\nWe have also permanently removed all ads across the app, significantly upgraded Head Tracking accuracy, and fixed aircraft repositioning altitude bugs. Enjoy a cleaner, faster, and truly connected flight deck."
+      "message_id": 1,
+      "title": "PC Bridge Update: Version 1.0.07",
+      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nTo prevent issues and ensure everything runs flawlessly, please go to Connection Guide and Documentation > Installation and Connection, and download Simulator Station Bridge v1.0.07."
     },
     "promo_banner": {
       "show": false,
