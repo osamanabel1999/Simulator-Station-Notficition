@@ -16,7 +16,7 @@
     "announcement": {
       "message_id": 11,
       "title": "PC Bridge Update: Version 1.0.07",
-      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nTo prevent issues and ensure everything runs flawlessly, please go to Connection Guide and Documentation > Installation and Connection, and download Simulator Station Bridge v1.0.07."
+      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nIMPORTANT: You must completely delete the old version of Simulator Station Bridge from your PC first. Once removed, go to Connection Guide and Documentation > Installation and Connection, download Simulator Station Bridge v1.0.07, and launch the new version."
     },
     "promo_banner": {
       "show": false,
@@ -44,7 +44,7 @@
     "announcement": {
       "message_id": 1,
       "title": "PC Bridge Update: Version 1.0.07",
-      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nTo prevent issues and ensure everything runs flawlessly, please go to Connection Guide and Documentation > Installation and Connection, and download Simulator Station Bridge v1.0.07."
+      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.07). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nIMPORTANT: You must completely delete the old version of Simulator Station Bridge from your PC first. Once removed, go to Connection Guide and Documentation > Installation and Connection, download Simulator Station Bridge v1.0.07, and launch the new version."
     },
     "promo_banner": {
       "show": false,
