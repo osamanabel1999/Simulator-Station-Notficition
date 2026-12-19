@@ -1,16 +1,16 @@
 {
-  "new_pass": false,
+  "new_pass": true,
   "ios": {
     "update": {
       "latest_version": "1.0.6",
-      "title": "Big Update: New Aircraft Support, TCAS & Weather Upgrades",
+      "title": "Major Release: Full Cockpit Integration",
       "features": [
-        "Expanded Overhead Panel & MCDU Support: We've added new aircraft integrations so you can run interactive Overhead Panel and MCDU workflows across even more flights.",
-        "Upgraded Head Tracking: Re-tuned and boosted for noticeably smoother, faster, and more responsive tracking—making every cockpit glance feel effortless.",
-        "Enhanced TCAS Experience: Fresh upgrades to traffic awareness and tracking so you can stay ahead of surrounding aircraft from departure to approach.",
-        "New Weather Control & Scenarios: Expanded weather tools with new scenario options so you can dial in dynamic conditions and put your skills to the test anytime.",
-        "Redesigned UI & Smoother Navigation: Refreshed screens, cleaner layouts, and more comfortable ergonomics across your iPhone and iPad for faster cockpit access.",
-        "Performance Boost & Bug Fixes: Under-the-hood optimizations, snappier response times, and key fixes across multiple pages for our smoothest release yet."
+        "Interactive Overhead Panel: Full zero-latency overhead control for ToLiss (A319-A340), Fenix A320 v3, FlyByWire A32NX, and iniBuilds (MSFS 2024).",
+        "Fenix MCDU & EFB Integration: Access and interact with your Fenix MCDU and Electronic Flight Bag directly inside Simulator Station.",
+        "Virtual Flight Control: Turn your iPhone or iPad into a zero-latency gyroscope flight controller with integrated throttle, flaps, spoilers, and brakes.",
+        "Upgraded Head Tracking: Re-engineered for fluid, jitter-free precision that rivals dedicated standalone head-tracking hardware.",
+        "Completely Ad-Free Experience: Permanently removed all banner ads for a clean, focused, distraction-free flight deck.",
+        "Refined UI & Core Fixes: Polished layouts, boosted performance, and resolved altitude discrepancies when repositioning your aircraft."
       ]
     },
     "announcement": {
@@ -30,10 +30,32 @@
   },
   "android": {
     "update": {
-      "latest_version": "1.0.8",
-      "title": "Big Update: New Aircraft Support, TCAS & Weather Upgrades",
+      "latest_version": "1.0.7",
+      "title": "Major Release: Full Cockpit Integration",
       "features": [
-        "Expanded Overhead Panel & MCDU Support: We've added new aircraft integrations so you can run interactive Overhead Panel and MCDU workflows across even more flights.",
-        "Upgraded Head Tracking: Re-tuned and boosted for noticeably smoother, faster, and more responsive tracking—making every cockpit glance feel effortless.",
-        "Enhanced TCAS Experience: Fresh upgrades to traffic awareness and tracking so you can stay ahead of surrounding aircraft from departure to approach.",
-        "New Weather Control
+        "Interactive Overhead Panel: Full zero-latency overhead control for ToLiss (A319-A340), Fenix A320 v3, FlyByWire A32NX, and iniBuilds (MSFS 2024).",
+        "Fenix MCDU & EFB Integration: Access and interact with your Fenix MCDU and Electronic Flight Bag directly inside Simulator Station.",
+        "Virtual Flight Control: Turn your phone or tablet into a zero-latency gyroscope flight controller with integrated throttle, flaps, spoilers, and brakes.",
+        "Upgraded Head Tracking: Re-engineered for fluid, jitter-free precision that rivals dedicated standalone head-tracking hardware.",
+        "Completely Ad-Free Experience: Permanently removed all banner ads for a clean, focused, distraction-free flight deck.",
+        "Refined UI & Core Fixes: Polished layouts, boosted performance, and resolved altitude discrepancies when repositioning your aircraft."
+      ]
+    },
+    "announcement": {
+      "message_id": 13,
+      "title": "PC Bridge Update: Version 1.0.8",
+      "body": "Attention Microsoft Flight Simulator 2020 & 2024 Users:\n\nWe have released a new update for Simulator Station Bridge on PC (v1.0.8). This release resolves several reported bugs and delivers key stability and performance improvements for a smoother, uninterrupted flight deck experience.\n\nIMPORTANT: You must completely delete the old version of Simulator Station Bridge from your PC first. Once removed, go to Connection Guide and Documentation > Installation and Connection, download Simulator Station Bridge v1.0.8, and launch the new version."
+    },
+    "promo_banner": {
+      "show": false,
+      "banner_id": 0,
+      "image_url": "https://raw.githubusercontent.com/osamanabel1999/Sim-app-Assests/refs/heads/main/IMG_3879.png",
+      "title": "Interactive Overhead Panel",
+      "body": "Manage every overhead switch and annunciator with zero latency directly from your screen. Full support for ToLiss, Fenix A320 v3, FlyByWire A32NX, and iniBuilds.",
+      "button_text": "Explore Now",
+      "button_link": ""
+    }
+  }
+}
+
+
