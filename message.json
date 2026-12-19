@@ -30,7 +30,7 @@
   },
   "android": {
     "update": {
-      "latest_version": "1.0.7",
+      "latest_version": "1.0.8",
       "title": "Big Update: New Aircraft Support, TCAS & Weather Upgrades",
       "features": [
         "Expanded Overhead Panel & MCDU Support: We've added new aircraft integrations so you can run interactive Overhead Panel and MCDU workflows across even more flights.",
