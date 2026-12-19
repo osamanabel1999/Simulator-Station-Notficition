@@ -3,14 +3,14 @@
   "ios": {
     "update": {
       "latest_version": "1.0.6",
-      "title": "Major Release: Full Cockpit Integration",
+      "title": "Big Update: New Aircraft Support, TCAS & Weather Upgrades",
       "features": [
-        "Interactive Overhead Panel: Full zero-latency overhead control for ToLiss (A319-A340), Fenix A320 v3, FlyByWire A32NX, and iniBuilds (MSFS 2024).",
-        "Fenix MCDU & EFB Integration: Access and interact with your Fenix MCDU and Electronic Flight Bag directly inside Simulator Station.",
-        "Virtual Flight Control: Turn your iPhone or iPad into a zero-latency gyroscope flight controller with integrated throttle, flaps, spoilers, and brakes.",
-        "Upgraded Head Tracking: Re-engineered for fluid, jitter-free precision that rivals dedicated standalone head-tracking hardware.",
-        "Completely Ad-Free Experience: Permanently removed all banner ads for a clean, focused, distraction-free flight deck.",
-        "Refined UI & Core Fixes: Polished layouts, boosted performance, and resolved altitude discrepancies when repositioning your aircraft."
+        "Expanded Overhead Panel & MCDU Support: We've added new aircraft integrations so you can run interactive Overhead Panel and MCDU workflows across even more flights.",
+        "Upgraded Head Tracking: Re-tuned and boosted for noticeably smoother, faster, and more responsive tracking—making every cockpit glance feel effortless.",
+        "Enhanced TCAS Experience: Fresh upgrades to traffic awareness and tracking so you can stay ahead of surrounding aircraft from departure to approach.",
+        "New Weather Control & Scenarios: Expanded weather tools with new scenario options so you can dial in dynamic conditions and put your skills to the test anytime.",
+        "Redesigned UI & Smoother Navigation: Refreshed screens, cleaner layouts, and more comfortable ergonomics across your iPhone and iPad for faster cockpit access.",
+        "Performance Boost & Bug Fixes: Under-the-hood optimizations, snappier response times, and key fixes across multiple pages for our smoothest release yet."
       ]
     },
     "announcement": {
@@ -31,14 +31,14 @@
   "android": {
     "update": {
       "latest_version": "1.0.7",
-      "title": "Major Release: Full Cockpit Integration",
+      "title": "Big Update: New Aircraft Support, TCAS & Weather Upgrades",
       "features": [
-        "Interactive Overhead Panel: Full zero-latency overhead control for ToLiss (A319-A340), Fenix A320 v3, FlyByWire A32NX, and iniBuilds (MSFS 2024).",
-        "Fenix MCDU & EFB Integration: Access and interact with your Fenix MCDU and Electronic Flight Bag directly inside Simulator Station.",
-        "Virtual Flight Control: Turn your phone or tablet into a zero-latency gyroscope flight controller with integrated throttle, flaps, spoilers, and brakes.",
-        "Upgraded Head Tracking: Re-engineered for fluid, jitter-free precision that rivals dedicated standalone head-tracking hardware.",
-        "Completely Ad-Free Experience: Permanently removed all banner ads for a clean, focused, distraction-free flight deck.",
-        "Refined UI & Core Fixes: Polished layouts, boosted performance, and resolved altitude discrepancies when repositioning your aircraft."
+        "Expanded Overhead Panel & MCDU Support: We've added new aircraft integrations so you can run interactive Overhead Panel and MCDU workflows across even more flights.",
+        "Upgraded Head Tracking: Re-tuned and boosted for noticeably smoother, faster, and more responsive tracking—making every cockpit glance feel effortless.",
+        "Enhanced TCAS Experience: Fresh upgrades to traffic awareness and tracking so you can stay ahead of surrounding aircraft from departure to approach.",
+        "New Weather Control & Scenarios: Expanded weather tools with new scenario options so you can dial in dynamic conditions and put your skills to the test anytime.",
+        "Redesigned UI & Smoother Navigation: Refreshed screens, cleaner layouts, and more comfortable ergonomics across your phone and tablet for faster cockpit access.",
+        "Performance Boost & Bug Fixes: Under-the-hood optimizations, snappier response times, and key fixes across multiple pages for our smoothest release yet."
       ]
     },
     "announcement": {
@@ -57,5 +57,3 @@
     }
   }
 }
-
-
